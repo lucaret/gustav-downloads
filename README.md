@@ -1,2 +1,3 @@
-# gustav-downloads
-Public downloads for Gustav (Mac and Android). App files only.
+# Gustav downloads
+
+Download Gustav at the Gustav website. App files only, no source code.
